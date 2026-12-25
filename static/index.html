@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#09090b">
+<title>GiftOffers</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header><div class="mark">G</div><div><div class="brand">GiftOffers</div><div class="sub">ОФФЕРЫ НА ПОДАРКИ</div></div></header>
+  <section class="hero"><div class="eyebrow">YOUR GIFT MARKET</div><h1>Создай<br><span>свой оффер.</span></h1><p>Оформи предложение на Telegram-подарок и поделись им с получателем.</p></section>
+  <section class="panel">
+    <label>ССЫЛКА НА NFT</label><input id="url" placeholder="https://t.me/nft/..." inputmode="url">
+    <label>НАЗВАНИЕ NFT</label><input id="title" placeholder="Например, Vice Cream #296251" maxlength="80">
+    <div class="twocol"><div><label>СУММА</label><input id="amount" type="number" min="1" max="1000000" value="500"></div><div><label>ВАЛЮТА</label><select id="currency"><option>Stars</option><option>TON</option></select></div></div>
+    <label>СРОК ДЕЙСТВИЯ</label><select id="hours"><option value="1">1 час</option><option value="6">6 часов</option><option value="24" selected>24 часа</option><option value="72">3 дня</option><option value="168">7 дней</option></select>
+    <button id="create">Создать оффер <span>↗</span></button>
+  </section>
+  <section id="result" class="result hidden"></section>
+  <section class="history"><div class="history-head"><h2>Мои офферы</h2><button class="refresh" id="refresh">Обновить</button></div><div id="list" class="empty">Пока офферов нет</div></section>
+  <footer>GIFT OFFERS</footer>
+</div>
+<script src="/static/app.js"></script>
+</body></html>
